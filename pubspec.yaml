@@ -1,0 +1,101 @@
+name: flutter_clean_template
+description: "Template Flutter com arquitetura limpa, modular e escalável"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+
+  # Routing
+  go_router: ^14.6.2
+
+  # Dependency Injection
+  get_it: ^8.0.3
+  injectable: ^2.5.0
+
+  # Code Generation (anotações)
+  freezed_annotation: ^3.0.0
+  json_annotation: ^4.9.0
+
+  # Network
+  dio: ^5.7.0
+  retrofit: ^4.4.1
+  pretty_dio_logger: ^1.4.0
+
+  # Storage
+  shared_preferences: ^2.3.3
+  flutter_secure_storage: ^9.2.2
+
+  # Environment Variables
+  flutter_dotenv: ^5.2.1
+
+  # Responsive Design
+  flutter_screenutil: ^5.9.3
+  responsive_framework: ^1.5.1
+
+  # Utils
+  intl: ^0.20.1
+  equatable: ^2.0.7
+  dartz: ^0.10.1
+  logger: ^2.5.0
+
+  # Error Tracking (opcional)
+  # sentry_flutter: ^8.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code Generation / Builders
+  build_runner: ^2.4.15
+  freezed: ^3.1.0
+  injectable_generator: ^2.5.0
+  json_serializable: ^6.8.0
+  retrofit_generator: ^9.1.4
+  riverpod_generator: ^2.6.4
+  riverpod_lint: ^2.6.3
+
+  # Linting / análise de código
+  flutter_lints: ^5.0.0
+  very_good_analysis: ^6.0.0
+
+  # Testing
+  mockito: ^5.4.4
+  mocktail: ^1.0.4
+
+# Mantendo assets, fonts etc.
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/images/
+    - assets/icons/
+
+  # Exemplo de fonte (descomente/customize conforme necessário)
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: assets/fonts/Roboto-Regular.ttf
+  #       - asset: assets/fonts/Roboto-Bold.ttf
+  #         weight: 700
+
+# Se necessário, forçar versões que evitem incompatibilidades conhecidas
+# dependency_overrides:
+#   # Há um bug relatado de incompatibilidade do analyzer_plugin 0.13.0 com analyzer 7.4.5. :contentReference[oaicite:0]{index=0}
+#   analyzer: ^7.3.0
+#   analyzer_plugin: ^0.11.0

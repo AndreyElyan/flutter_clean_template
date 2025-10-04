@@ -1,0 +1,19 @@
+# Build configuration for build_runner
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          explicit_to_json: true
+          field_rename: snake
+
+      freezed:
+        options:
+          union_key: type
+          union_value_case: pascal
+
+      injectable_generator:
+        enabled: true
+
+      riverpod_generator:
+        enabled: true
